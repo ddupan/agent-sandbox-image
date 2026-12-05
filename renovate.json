@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "packageRules": [
+    {
+      "description": "Floating debian:13-slim tag: digest bumps are security rebuilds (Chromium comes from Debian security); merge them once the image builds.",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["docker.io/library/debian"],
+      "matchUpdateTypes": ["digest"],
+      "automerge": true
+    }
+  ]
+}
