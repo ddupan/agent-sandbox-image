@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: agent-sandbox-image
+  description: "Browser sandbox image for the personal agent: Chromium + TigerVNC, CDP for the agent, noVNC for a human"
+spec:
+  type: library
+  owner: user:default/panxiao81
+  lifecycle: production
+  system: ai
